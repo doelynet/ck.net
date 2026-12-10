@@ -4,6 +4,7 @@ import { cms } from "@/lib/cms"
 
 export default async function Demo() {
   const entries = await cms.getEntries("projects")
+  console.log("[v0] projects count:", entries.length)
   const films: ChrisFilm[] = entries
     .map(({ data }) => ({
       title: data.title,
