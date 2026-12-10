@@ -2,7 +2,7 @@
 title: Family Bank
 client: Family Bank
 category: commercial
-thumbnail: family.png
+thumbnail: /images/family.png
 order: 12
 links: []
 ---
