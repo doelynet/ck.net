@@ -28,7 +28,7 @@ export default async function Demo() {
       navStatus={{ label: "Available for", detail: "select projects" }}
       name={{ first: "Chris", last: "Kimunya" }}
       intro={{
-        roles: ["Film Maker", "1st Assistant Director", "Director"],
+        roles: ["Film Maker"],
         headline: ["From first call sheet", "to final wrap, I keep", "the story on schedule."],
         description: "I work across commercials, television series and international features, keeping sets calm and stories on track.",
       }}
